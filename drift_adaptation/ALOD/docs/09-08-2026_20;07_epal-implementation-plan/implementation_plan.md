@@ -7,8 +7,6 @@ Learning), using EUA acquisition exclusively, without FDP or diversity
 reranking. This document incorporates the user's corrected name, EPAL.
 Runtime implementation has not started; only this plan is added.
 
-Design source: `.chatgpt/error_predictor_feature_design.md` (read as UTF-8).
-
 ## Public interface
 
 - Use one method entry, `--method epal`, with no ECA/EUA or only/full mode.
