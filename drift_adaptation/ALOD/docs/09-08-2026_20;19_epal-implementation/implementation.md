@@ -3,8 +3,7 @@
 ## Objective
 
 Implement the approved EPAL (Error Prediction-based Active Learning) plan in
-`docs/09-08-2026_20;07_epal-implementation-plan/implementation_plan.md` using
-`.chatgpt/error_predictor_feature_design.md` as the feature specification.
+`docs/09-08-2026_20;07_epal-implementation-plan/implementation_plan.md`.
 
 ## Behavior and affected files
 
