@@ -2,9 +2,8 @@
 
 ## Objective and evidence status
 
-Translate `.chatgpt/ChatGPT-AL for OD 아이디어 구체화-20260908-2052.md`
-into falsifiable experiments for EPAL. The document was read completely in
-UTF-8, then checked against the PAL paper, TIDE paper/toolbox and local code.
+Define falsifiable experiments for EPAL using the PAL paper,
+TIDE paper/toolbox and local code.
 This task plans experiments; it does not run them or change runtime settings.
 
 Working question: does separately modeling classification, localization and
